@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Traffic Accident Analysis Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Leaflet Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🚦 Traffic Accident Analysis</h1>
+        <p>Insights on Road Conditions, Weather & Time Patterns</p>
+    </header>
+
+    <div class="dashboard">
+
+        <!-- Chart 1 -->
+        <div class="card">
+            <h3>Accidents by Weather</h3>
+            <canvas id="weatherChart"></canvas>
+        </div>
+
+        <!-- Chart 2 -->
+        <div class="card">
+            <h3>Accidents by Time of Day</h3>
+            <canvas id="timeChart"></canvas>
+        </div>
+
+        <!-- Chart 3 -->
+        <div class="card">
+            <h3>Road Conditions Impact</h3>
+            <canvas id="roadChart"></canvas>
+        </div>
+
+        <!-- Map -->
+        <div class="card map-card">
+            <h3>Accident Hotspots</h3>
+            <div id="map"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
